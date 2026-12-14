@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    margin: 0;
+    background: #f5f8fa;
+}
+
+header {
+    background: #0A3D5D;
+    min-height: 95px;
+    padding: 10px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 8px #cccccc;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+
+#baia {
+    color: #34C759;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+#inswi {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+#slogan {
+    color: white;
+    font-size: 13px;
+    margin: 0;
+}
+
+#nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+}
+
+#abrevia {
+    min-height: 520px;
+    padding: 60px 8%;
+    background-image:
+        linear-gradient(rgba(0, 30, 45, 0.30), rgba(0, 30, 45, 0.45)),
+        url("../IMAGENS/Pescador.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+footer {
+    background: #0A3D5D;
+    min-height: 75px;
+    margin-top: 40px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#roda{
+    color: white;
+}
+

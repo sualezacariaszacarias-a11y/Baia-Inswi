@@ -1,0 +1,109 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    margin: 0;
+    background: #f5f8fa;
+}
+
+header {
+    background: #0A3D5D;
+    min-height: 95px;
+    padding: 10px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 8px #cccccc;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+#baia{
+    color: #34C759;
+    display: flex;
+}
+
+#inswi{
+     color:#0D99FF;
+}
+
+a{
+    color: white;
+}
+
+.camarao{
+    display: grid;
+    grid-template-columns: repeat(3, 3fr);
+    gap: 20px;
+    width: 100px;
+    box-sizing: border-box;
+    padding: 20px;
+    position: relative;
+    right:-213px;
+    transform: matrix(3);
+}
+
+#cards{
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #dddddd;
+    border: 1px solid #eeeeee;
+    padding-bottom: 12px;
+}
+
+/*IMAGENS DOS CARDS */
+#cards img{
+    width:300PX;
+     height:100px;
+     border-radius: 5px;
+}
+
+
+#btn{
+    background-color: #0f4d74;
+    border: 1px solid black;
+    border-radius: 5px;
+    color:white;
+    box-shadow: 1px 1px 1px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+     
+     
+}
+
+/* ADAPTAÇÃO PARA TELEMÓVEIS */
+
+@media (max-width: 600px) {
+    .camarao{
+        grid-template-columns: 1fr;
+    }
+}
+
+
+footer{
+     background-color: #0A3D5D;
+    border: 1px solid black;
+    box-shadow: 2px 2px 10px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+}
+
+#roda{
+    color: white;
+}

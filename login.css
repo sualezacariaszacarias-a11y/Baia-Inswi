@@ -1,0 +1,202 @@
+ *{
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    margin: 0;
+    background: #f5f8fa;
+}
+
+header {
+    background: #0A3D5D;
+    min-height: 95px;
+    padding: 10px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 8px #cccccc;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+#slogan {
+    color: white;
+    font-size: 13px;
+    margin: 0;
+}
+
+#nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+}
+
+#nav a:hover {
+    background: #34C759;
+    border-color: #34C759;
+}
+
+#baia {
+    color: #34C759;
+}
+
+#inswi {
+    color:white;
+}
+
+.cadastro {
+    background-color: white;
+    width: 350px;
+    max-width: calc(100% - 70px);
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.cadastro h2 {
+    text-align: center;
+    color: #0A3D5D;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    display: block;
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+.cadastro form > label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.cadastro form > input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.cadastro input:focus {
+    outline: none;
+    border-color: #0D99FF;
+    box-shadow: 0 0 4px rgba(13, 153, 255, 0.3);
+}
+
+/* LEMBRAR DE MIM */
+.sub {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.sub input {
+    cursor: pointer;
+}
+
+.sub label {
+    font-size: 14px;
+    cursor: pointer;
+    color:  #0D99FF;
+}
+
+/* BOTÃO CRIAR CONTA */
+#criar {
+    display: block;
+    margin: 10px 12px 0 auto;
+    padding: 8px 12px;
+    background: #191972;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+     width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* EFEITO DO BOTÃO */
+#criar:hover {
+    background: #34C759;
+}
+
+/* TEXTOS INFERIORES */
+.forma {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* LINKS */
+#lembrar,
+#entrar {
+    color: #0D99FF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#lembrar:hover{
+    text-decoration: underline;
+}
+
+#entrar:hover {
+    text-decoration: underline;
+}
+
+/* RODAPÉ DA PÁGINA */
+footer {
+    background-color: #0A3D5D;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+#roda {
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+/* ADAPTAÇÃO PARA TELEMÓVEIS */
+@media (max-width: 480px) {
+    .cadastro {
+        margin: 25px auto;
+        padding: 20px;
+    }
+
+    #roda {
+        display: block;
+        margin: 8px 0 0;
+    }
+}
